@@ -1,0 +1,17 @@
+{
+  "dados": {
+    "produto": "sentrix",
+    "versoes": [
+      {
+        "versao": "0.28.0",
+        "publicada_em": "2026-12-09T02:20:22.517082+00:00",
+        "notas": "Servidor publico ligado na versao 0.28.0",
+        "pacote": "sentrix-0.28.0.tar.gz.cifrado",
+        "sha256": "98c1cd05576500ebbd233c8273b3243621983005464a8936b7dc379955a411a0",
+        "tamanho": 1025569,
+        "app_minimo": ""
+      }
+    ]
+  },
+  "assinatura": "6/hCKJA/QsHTvtLi2o0j1Ee1URjyKb3npvHs0i/zX7Dn82JYSL/QU0YT8URp8me/ZlB0jE2tT/9s7KbDJ7GbDA=="
+}
