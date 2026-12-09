@@ -10,8 +10,17 @@
         "sha256": "98c1cd05576500ebbd233c8273b3243621983005464a8936b7dc379955a411a0",
         "tamanho": 1025569,
         "app_minimo": ""
+      },
+      {
+        "versao": "0.28.1",
+        "publicada_em": "2026-12-09T07:48:01.666486+00:00",
+        "notas": "Barra de menus corrigida: os menus que não cabem vão para o botão ⋯ e o Parada geral não fica mais espremido",
+        "pacote": "sentrix-0.28.1.tar.gz.cifrado",
+        "sha256": "122539f68fc7e13f2561cd7db5251be4285f2c168e7270ad255a004c5b70a639",
+        "tamanho": 1026416,
+        "app_minimo": ""
       }
     ]
   },
-  "assinatura": "6/hCKJA/QsHTvtLi2o0j1Ee1URjyKb3npvHs0i/zX7Dn82JYSL/QU0YT8URp8me/ZlB0jE2tT/9s7KbDJ7GbDA=="
+  "assinatura": "y0rKWnO6bn1MtO1CjymN9qf4u8QiO0tpCuOfpN+tImfSGrtMVOIGIKeYOqe+Yl6ptXMi2MNjM51XBOP9XB47Cw=="
 }
