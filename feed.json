@@ -28,8 +28,17 @@
         "sha256": "e38de54ff479cf16722a318ac317dcef3d65b970b6d2142aceceb070b38396b4",
         "tamanho": 1033553,
         "app_minimo": ""
+      },
+      {
+        "versao": "0.31.0",
+        "publicada_em": "2026-12-10T01:45:26.308155+00:00",
+        "notas": "Bloco 29 — OWASP A01: arquivos e repositórios sensíveis expostos (.git, .env, backups de config, credenciais da nuvem), só GET/HEAD, backups grandes só por HEAD, segredos mascarados",
+        "pacote": "sentrix-0.31.0.tar.gz.cifrado",
+        "sha256": "44e2ed633b405dabffa1fdb8388ad35bc55dc2aa63521c1cfb0df911daf41bd9",
+        "tamanho": 1036370,
+        "app_minimo": ""
       }
     ]
   },
-  "assinatura": "vG4dbspB2Sw8SxtcwH1OpTxoJzd9nd+VKk0CX21lXqBXkx3BQgyCsckx2c8ShVBG+PyBXuyJcN28uLP0lobkCg=="
+  "assinatura": "FwIi5u45r/A277+LkVo28WULMB4PHfEGAw0X0u4HgEVDOFRhZS3XETIpxnMbBg4Y6mqgdkb3Ft+VEjXLeSCMBw=="
 }
