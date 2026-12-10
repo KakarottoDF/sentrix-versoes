@@ -19,8 +19,17 @@
         "sha256": "122539f68fc7e13f2561cd7db5251be4285f2c168e7270ad255a004c5b70a639",
         "tamanho": 1026416,
         "app_minimo": ""
+      },
+      {
+        "versao": "0.30.0",
+        "publicada_em": "2026-12-10T00:36:29.614835+00:00",
+        "notas": "Blocos 27 e 28 — OWASP A05 (injeção de template SSTI e de comando, provadas sem executar código) e A02 (endpoints de gestão/Actuator/heapdump/metrics abertos e introspecção de GraphQL), só leitura",
+        "pacote": "sentrix-0.30.0.tar.gz.cifrado",
+        "sha256": "e38de54ff479cf16722a318ac317dcef3d65b970b6d2142aceceb070b38396b4",
+        "tamanho": 1033553,
+        "app_minimo": ""
       }
     ]
   },
-  "assinatura": "y0rKWnO6bn1MtO1CjymN9qf4u8QiO0tpCuOfpN+tImfSGrtMVOIGIKeYOqe+Yl6ptXMi2MNjM51XBOP9XB47Cw=="
+  "assinatura": "vG4dbspB2Sw8SxtcwH1OpTxoJzd9nd+VKk0CX21lXqBXkx3BQgyCsckx2c8ShVBG+PyBXuyJcN28uLP0lobkCg=="
 }
