@@ -37,8 +37,17 @@
         "sha256": "44e2ed633b405dabffa1fdb8388ad35bc55dc2aa63521c1cfb0df911daf41bd9",
         "tamanho": 1036370,
         "app_minimo": ""
+      },
+      {
+        "versao": "0.32.0",
+        "publicada_em": "2026-12-11T01:21:26.999182+00:00",
+        "notas": "Bloco 30 — login simples e perfis: entrar só com usuário e senha (duas etapas opcionais), cada perfil abre a sua tela, superusuário com a versão total",
+        "pacote": "sentrix-0.32.0.tar.gz.cifrado",
+        "sha256": "9856668ce7e071283f63022cdc4cee90ccc6d2567668d183bf7b49feb445c4b9",
+        "tamanho": 1040531,
+        "app_minimo": ""
       }
     ]
   },
-  "assinatura": "FwIi5u45r/A277+LkVo28WULMB4PHfEGAw0X0u4HgEVDOFRhZS3XETIpxnMbBg4Y6mqgdkb3Ft+VEjXLeSCMBw=="
+  "assinatura": "HAlN2Ge9B1yqez3zs6aRVZcJa7kb/jWAXATlj9eqHauCwatZYX2jZVnUp61Pxw/9D5IRayqhwwcK/5amgctKAA=="
 }
