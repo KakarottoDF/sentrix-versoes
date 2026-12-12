@@ -109,8 +109,17 @@
         "sha256": "bb1e4733f6d94a7467ddd0d66942c765fa02e8da85b287ae2217138c92f782af",
         "tamanho": 1085104,
         "app_minimo": ""
+      },
+      {
+        "versao": "0.40.0",
+        "publicada_em": "2026-12-12T21:10:06.398850+00:00",
+        "notas": "Bloco 38: proteção contra força bruta no login (só medir: no máximo 6 senhas erradas, para na primeira reação). Fase 4 (OWASP Top 10) completa.",
+        "pacote": "sentrix-0.40.0.tar.gz.cifrado",
+        "sha256": "705ebb95f9d811d5d44f9163c82a5b63e713420b5c66da602e88941ec36163c7",
+        "tamanho": 1089630,
+        "app_minimo": ""
       }
     ]
   },
-  "assinatura": "ZOFVSEwICmNWJAoMGqwgfG/ESRt3LCXeyRuTS9kySgVZI2KBhaq2V8t4+bVIXIl8BeJso0Gb/gua1vip15yyAg=="
+  "assinatura": "rmp7Ks91AKBBmCyTMLswm0N2hn5LNvPJ5Ok+aBVMvOmmpfFnexvQJLRCkgY2v8sC2jET0S8M4LKPNEMSm1vZCg=="
 }
