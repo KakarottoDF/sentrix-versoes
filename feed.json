@@ -64,8 +64,17 @@
         "sha256": "94d084347ac4fbe5622fc3fefba4a216f73695c28ec01799c173cb0cdc994947",
         "tamanho": 1053603,
         "app_minimo": ""
+      },
+      {
+        "versao": "0.35.0",
+        "publicada_em": "2026-12-12T09:18:06.639956+00:00",
+        "notas": "Bloco 33 — tela de login insegura: senha na URL, no código ou à vista e sessão no endereço",
+        "pacote": "sentrix-0.35.0.tar.gz.cifrado",
+        "sha256": "167bb50c3e9b881923812b34aa490179282a3215265a03b900d0b0c05f6172fc",
+        "tamanho": 1058270,
+        "app_minimo": ""
       }
     ]
   },
-  "assinatura": "c94xA284Fd42rA+KKPr7fumAZOxShqdoJLq3zxc30L1XpBORWs9g6R7a2TJeqwhkdy7kdsZ7koz7jlmq2WL0Cg=="
+  "assinatura": "q3YDWcPeFQgQDGUHqMb2XEfQFsLww9tBFrLZjmW4hWgVpeLzlEEz9qLGkRvjihK+oI+EaUIiyeV0gGqkSkxhAw=="
 }
