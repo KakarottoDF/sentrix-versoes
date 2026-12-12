@@ -91,8 +91,17 @@
         "sha256": "55355a5334280b96739e7bad2a4cad63bac5ca64b9f3fa4999fd81ff3119e216",
         "tamanho": 1071729,
         "app_minimo": ""
+      },
+      {
+        "versao": "0.38.0",
+        "publicada_em": "2026-12-12T14:07:55.943168+00:00",
+        "notas": "Bloco 36: conferência de achados — o mesmo teste roda de novo antes do relatório, com as travas de sempre; resultado continua lá, não apareceu de novo ou sem conclusão",
+        "pacote": "sentrix-0.38.0.tar.gz.cifrado",
+        "sha256": "2fe5384b950ac724dac2fa02878ddb44c9173d9304be7396bc7e83c4fe410e27",
+        "tamanho": 1078425,
+        "app_minimo": ""
       }
     ]
   },
-  "assinatura": "L3jGt7vogIcWcC1koIwqRfqOyvsQwkENeeW07Dgn46xM1IJh4KYtAObA18LLBSJ2WmsDp2BNH3sRO4S1ra1GDg=="
+  "assinatura": "SaEGDKSDQ+V7wUCUc64h/lizWKD7u7ZslLFq20YPKx+rAiQQEBBCQ/kwVfU+6QEzV8ikHXEEFqXtNHXkafa2CQ=="
 }
