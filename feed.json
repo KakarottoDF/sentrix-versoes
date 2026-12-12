@@ -46,8 +46,17 @@
         "sha256": "9856668ce7e071283f63022cdc4cee90ccc6d2567668d183bf7b49feb445c4b9",
         "tamanho": 1040531,
         "app_minimo": ""
+      },
+      {
+        "versao": "0.33.0",
+        "publicada_em": "2026-12-12T00:51:41.086782+00:00",
+        "notas": "Bloco 31 — Estudo em dia: trilha OWASP avançado (5 missões, 9 desafios) e missões de login simples e perfis",
+        "pacote": "sentrix-0.33.0.tar.gz.cifrado",
+        "sha256": "cffba14665a91870d5b19c60580970c136123c22a5f6305ee8fad01f0e16a2be",
+        "tamanho": 1048561,
+        "app_minimo": ""
       }
     ]
   },
-  "assinatura": "HAlN2Ge9B1yqez3zs6aRVZcJa7kb/jWAXATlj9eqHauCwatZYX2jZVnUp61Pxw/9D5IRayqhwwcK/5amgctKAA=="
+  "assinatura": "JOsZDQuOoq050dbsKRYF2FhVkOmAf/NtW3iemHRvYo+LfmSl21sGGUtIFb3wFMr+XLQ0NS0QrOGu8d7xDkK7CQ=="
 }
