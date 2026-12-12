@@ -55,8 +55,17 @@
         "sha256": "cffba14665a91870d5b19c60580970c136123c22a5f6305ee8fad01f0e16a2be",
         "tamanho": 1048561,
         "app_minimo": ""
+      },
+      {
+        "versao": "0.34.0",
+        "publicada_em": "2026-12-12T02:01:37.781249+00:00",
+        "notas": "Bloco 32 — painéis de administração expostos; perfil OWASP sem achado repetido; Completo com todos os testes do OWASP Top 10",
+        "pacote": "sentrix-0.34.0.tar.gz.cifrado",
+        "sha256": "94d084347ac4fbe5622fc3fefba4a216f73695c28ec01799c173cb0cdc994947",
+        "tamanho": 1053603,
+        "app_minimo": ""
       }
     ]
   },
-  "assinatura": "JOsZDQuOoq050dbsKRYF2FhVkOmAf/NtW3iemHRvYo+LfmSl21sGGUtIFb3wFMr+XLQ0NS0QrOGu8d7xDkK7CQ=="
+  "assinatura": "c94xA284Fd42rA+KKPr7fumAZOxShqdoJLq3zxc30L1XpBORWs9g6R7a2TJeqwhkdy7kdsZ7koz7jlmq2WL0Cg=="
 }
