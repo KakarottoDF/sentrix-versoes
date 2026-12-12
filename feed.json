@@ -100,8 +100,17 @@
         "sha256": "2fe5384b950ac724dac2fa02878ddb44c9173d9304be7396bc7e83c4fe410e27",
         "tamanho": 1078425,
         "app_minimo": ""
+      },
+      {
+        "versao": "0.39.0",
+        "publicada_em": "2026-12-12T15:24:44.453246+00:00",
+        "notas": "Bloco 37: controle de acesso por função (BFLA) — com contas de teste Admin e Comum, confere se a conta comum alcança as telas de administração; só leitura, ações de admin apenas observadas",
+        "pacote": "sentrix-0.39.0.tar.gz.cifrado",
+        "sha256": "bb1e4733f6d94a7467ddd0d66942c765fa02e8da85b287ae2217138c92f782af",
+        "tamanho": 1085104,
+        "app_minimo": ""
       }
     ]
   },
-  "assinatura": "SaEGDKSDQ+V7wUCUc64h/lizWKD7u7ZslLFq20YPKx+rAiQQEBBCQ/kwVfU+6QEzV8ikHXEEFqXtNHXkafa2CQ=="
+  "assinatura": "ZOFVSEwICmNWJAoMGqwgfG/ESRt3LCXeyRuTS9kySgVZI2KBhaq2V8t4+bVIXIl8BeJso0Gb/gua1vip15yyAg=="
 }
