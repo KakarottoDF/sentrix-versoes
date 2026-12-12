@@ -82,8 +82,17 @@
         "sha256": "28737a8ecad5e77b774762b9a0f9fe14083a09def16eb6fcdc2e8a4ad47e0c76",
         "tamanho": 1062781,
         "app_minimo": ""
+      },
+      {
+        "versao": "0.37.0",
+        "publicada_em": "2026-12-12T12:39:03.154793+00:00",
+        "notas": "Bloco 35: análise de TLS (certificado vencido, autoassinado, de outro nome, TLS 1.0/1.1, cifra fraca) só pelo aperto de mão; porta TLS no SDK 0.6; Loja de Treino também em HTTPS.",
+        "pacote": "sentrix-0.37.0.tar.gz.cifrado",
+        "sha256": "55355a5334280b96739e7bad2a4cad63bac5ca64b9f3fa4999fd81ff3119e216",
+        "tamanho": 1071729,
+        "app_minimo": ""
       }
     ]
   },
-  "assinatura": "8+sk9630I/3oCqwBK1OcsIiXsC6RxRAQm1BDCZZBfJ+6vfB89WDUAa9d8m9yrwyzT9rzBtV2fFtWTa++DZ+XCg=="
+  "assinatura": "L3jGt7vogIcWcC1koIwqRfqOyvsQwkENeeW07Dgn46xM1IJh4KYtAObA18LLBSJ2WmsDp2BNH3sRO4S1ra1GDg=="
 }
