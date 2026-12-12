@@ -73,8 +73,17 @@
         "sha256": "167bb50c3e9b881923812b34aa490179282a3215265a03b900d0b0c05f6172fc",
         "tamanho": 1058270,
         "app_minimo": ""
+      },
+      {
+        "versao": "0.36.0",
+        "publicada_em": "2026-12-12T10:09:57.892264+00:00",
+        "notas": "Bloco 34 — SSRF provado só com o próprio site autorizado",
+        "pacote": "sentrix-0.36.0.tar.gz.cifrado",
+        "sha256": "28737a8ecad5e77b774762b9a0f9fe14083a09def16eb6fcdc2e8a4ad47e0c76",
+        "tamanho": 1062781,
+        "app_minimo": ""
       }
     ]
   },
-  "assinatura": "q3YDWcPeFQgQDGUHqMb2XEfQFsLww9tBFrLZjmW4hWgVpeLzlEEz9qLGkRvjihK+oI+EaUIiyeV0gGqkSkxhAw=="
+  "assinatura": "8+sk9630I/3oCqwBK1OcsIiXsC6RxRAQm1BDCZZBfJ+6vfB89WDUAa9d8m9yrwyzT9rzBtV2fFtWTa++DZ+XCg=="
 }
