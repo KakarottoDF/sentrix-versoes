@@ -118,8 +118,17 @@
         "sha256": "705ebb95f9d811d5d44f9163c82a5b63e713420b5c66da602e88941ec36163c7",
         "tamanho": 1089630,
         "app_minimo": ""
+      },
+      {
+        "versao": "0.41.0",
+        "publicada_em": "2026-12-17T01:09:22.124688+00:00",
+        "notas": "Bloco 39: BOLA em API com duas contas (OWASP API1). Confirma, com o inventário da API e 2 contas de teste, se a conta B lê o objeto da conta A pela API. Fase 8 (APIs) a 40%.",
+        "pacote": "sentrix-0.41.0.tar.gz.cifrado",
+        "sha256": "025340f46e2eb4881ada7f658cc5aba1fc818936ebc258d3de0dba3ff4032aeb",
+        "tamanho": 1095335,
+        "app_minimo": ""
       }
     ]
   },
-  "assinatura": "rmp7Ks91AKBBmCyTMLswm0N2hn5LNvPJ5Ok+aBVMvOmmpfFnexvQJLRCkgY2v8sC2jET0S8M4LKPNEMSm1vZCg=="
+  "assinatura": "1wvSzC3a0zKv4IvR2F541wVvext4NuR7jifhL+cG/3L28P1dQ2+LSesck9qP2c5RvS94JYSBPlmEqPcRYN5cDQ=="
 }
