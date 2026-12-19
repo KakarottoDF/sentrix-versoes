@@ -127,8 +127,17 @@
         "sha256": "025340f46e2eb4881ada7f658cc5aba1fc818936ebc258d3de0dba3ff4032aeb",
         "tamanho": 1095335,
         "app_minimo": ""
+      },
+      {
+        "versao": "0.172.0",
+        "publicada_em": "2026-12-19T13:29:21.388505+00:00",
+        "notas": "Blocos 154 a 170: OWASP API e IA completos nos laboratorios, desafios do chat de IA, SAST em 10 linguagens, autoteste com disco, IA local, versao em dia e campanhas travadas",
+        "pacote": "sentrix-0.172.0.tar.gz.cifrado",
+        "sha256": "69b6a4a5fcd08db27100ef2b1b68bfe7751766d85933de423961853bcfd5c1fc",
+        "tamanho": 1577285,
+        "app_minimo": ""
       }
     ]
   },
-  "assinatura": "1wvSzC3a0zKv4IvR2F541wVvext4NuR7jifhL+cG/3L28P1dQ2+LSesck9qP2c5RvS94JYSBPlmEqPcRYN5cDQ=="
+  "assinatura": "rqrz/lYbZ1Iop8R3ZM1Ev+QYo74KsuHh6jxOPKRTlJgNfGdASrLZZLUqF91dJyhZ1/ol+TzZtjG4JJXIt4WZCA=="
 }
